@@ -1,0 +1,25 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Mutual Non-Disclosure Agreement (the "Agreement") is entered into as of March 3, 2025 (the "Effective Date") by and between Acme Corp ("Acme") and Globex Holdings Inc. ("Globex").
+
+1. Confidential Information. Each party may act as the disclosing party or the receiving party. Confidential information includes technical data, product roadmaps, pricing and customer lists disclosed by either party.
+
+2. Confidentiality Obligations. The receiving party shall keep all confidential information strictly confidential and shall not disclose it to any third party without prior written consent. The receiving party shall use the confidential information solely for the Purpose.
+
+3. Term. This Agreement shall remain in effect for a term of two (2) years from the Effective Date. Confidentiality obligations survive for five (5) years after expiration.
+
+4. Non-Solicitation. During the term and for twelve (12) months thereafter, neither party shall solicit any employee of the other party for employment.
+
+5. Return or Destruction. Upon written request, the receiving party shall return or destroy all confidential information within thirty (30) days of the request.
+
+6. Governing Law. This Agreement shall be governed by the laws of the State of Delaware, without regard to its conflict of laws principles.
+
+7. Notice. Any notice under this Agreement shall be given in writing at least thirty (30) days prior written notice to the addresses below. Legal contact: legal@acme.example.
+
+Acme Corp
+By: Jordan Reyes
+Date: March 3, 2025
+
+Globex Holdings Inc.
+By: Priya Natarajan
+Date: March 3, 2025
